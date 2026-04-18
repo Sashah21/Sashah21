@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D34CF7&center=true&width=435&lines=Desarrollador+Backend+junior;Estudiante+autodidacta" alt="Typing SVG" /></a>
 </p>
 
-- 👨‍💻 Desarrollándome como **Backend Development**
+- 👨‍💻 Desarrollándome como **Backend Developer**
 
 - 🌱 Actualmente aprendiendo: **.Net(Framework y core)**, **javascript** y **docker**
 
